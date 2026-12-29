@@ -1726,3 +1726,82 @@ body {
   border-radius: 14px;
   animation: diceShake 0.5s ease-in-out infinite;
 }
+
+.bg-pattern {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: url('/bg-lg.png');
+  background-size: 500px 500px;
+  background-repeat: repeat;
+  background-position: 0 0;
+  opacity: 0.35;
+}
+
+.light {
+  background-image: url('../bg...') /* нет, для public лучше через / */
+}
+
+.bg-pattern {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-size: 500px 500px;
+  background-repeat: repeat;
+  background-position: 0 0;
+  opacity: 0.35;
+}
+
+.light {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-size: 100% 100%;
+  background-repeat: repeat-x;
+  background-position: 0 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.55;
+}
+
+@font-face {
+  font-family: 'Marvin';
+  src: url('/online-dice/fonts/Marvin-webfont.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.bg-pattern {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-size: 500px 500px;
+  background-repeat: repeat;
+  background-position: 0 0;
+  opacity: 0.35;
+}
+
+.light {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-size: 100% 100%;
+  background-repeat: repeat-x;
+  background-position: 0 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.55;
+}
+
+html, body {
+  background: #08f radial-gradient(#f1f9ff, #08f);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  
+}

@@ -18,6 +18,8 @@ const ROLL_PHRASES = [
   'WHAT COLOR IT WILL BE?',
 ];
 
+const BASE = import.meta.env.BASE_URL;
+
 function randomId() {
   const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
   let out = '';
@@ -50,7 +52,7 @@ export default function App() {
   const playRollSound = useCallback(() => {
     try {
       if (!rollAudioRef.current) {
-        rollAudioRef.current = new Audio('/sounds/roll.ogg');
+        rollAudioRef.current = new Audio(`${BASE}sounds/roll.ogg`);
         rollAudioRef.current.volume = 0.7;
       }
       rollAudioRef.current.currentTime = 0;
@@ -61,7 +63,7 @@ export default function App() {
   const playSuccessSound = useCallback(() => {
     try {
       if (!successAudioRef.current) {
-        successAudioRef.current = new Audio('/sounds/success.ogg');
+        successAudioRef.current = new Audio(`${BASE}sounds/success.ogg`);
         successAudioRef.current.volume = 0.7;
       }
       successAudioRef.current.currentTime = 0;
@@ -75,7 +77,7 @@ export default function App() {
     const phrase = ROLL_PHRASES[Math.floor(Math.random() * ROLL_PHRASES.length)];
     setRollText(phrase);
     setIsRolling(true);
-    setCurrentId(randomId()); // ID меняется сразу при нажатии
+    setCurrentId(randomId());
     playRollSound();
 
     setTimeout(() => {
@@ -141,7 +143,14 @@ export default function App() {
 
   return (
     <>
-      <div className="light" />
+      <div
+        className="bg-pattern"
+        style={{ backgroundImage: `url(${BASE}bg-lg.png)` }}
+      />
+      <div
+        className="light"
+        style={{ backgroundImage: `url(${BASE}light.png)` }}
+      />
 
       {isRolling && (
         <div className="roll-overlay">
