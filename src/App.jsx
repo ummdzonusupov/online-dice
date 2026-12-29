@@ -18,7 +18,9 @@ const ROLL_PHRASES = [
   'WHAT COLOR IT WILL BE?',
 ];
 
-const BASE = import.meta.env.BASE_URL;
+const BASE = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
 
 function randomId() {
   const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
