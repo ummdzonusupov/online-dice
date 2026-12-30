@@ -100,7 +100,7 @@ export default function App() {
       ].slice(0, 20));
 
       playSuccessSound();
-    }, 2200);
+    }, 1000);
   }, [diceCount, pickColor, isRolling, playRollSound, playSuccessSound]);
 
   useEffect(() => {
@@ -155,7 +155,7 @@ export default function App() {
       />
 
       {isRolling && (
-        <div className="roll-overlay">
+        <div className="roll-overlay is-rolling">
           <div className="lets-go-text">{rollText}</div>
           <div className="rolling-dice">
             {Array.from({ length: diceCount }).map((_, i) => (
