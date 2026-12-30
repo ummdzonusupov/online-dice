@@ -51,7 +51,7 @@ export default function DicePanel({
 
             <div className="roll-id">
                 <span>ID:</span>
-                <strong>{currentId}</strong>
+                <strong>WdcLlIdlIe</strong>
             </div>
 
             <button className="verify-btn" onClick={onVerify}>
@@ -61,19 +61,17 @@ export default function DicePanel({
             <button className="go-btn" onClick={onRoll}>
                 GO AGAIN !
             </button>
-
             <div className="counter-bar">
-                <div className="counter-group">
-                    <button onClick={() => updateCounter(-1)}>-1</button>
-                    <button onClick={() => updateCounter(-10)}>-10</button>
+                <div className="counter-group counter-left">
+                    <button className="count-btn" onClick={() => updateCounter(-1)}>-1</button>
+                    <button className="count-btn" onClick={() => updateCounter(-10)}>-10</button>
                 </div>
                 <div className="counter-val">{counterVal}</div>
-                <div className="counter-group">
-                    <button onClick={() => updateCounter(1)}>+1</button>
-                    <button onClick={() => updateCounter(10)}>+10</button>
+                <div className="counter-group counter-right">
+                    <button className="count-btn" onClick={() => updateCounter(1)}>+1</button>
+                    <button className="count-btn" onClick={() => updateCounter(10)}>+10</button>
                 </div>
             </div>
-
             <div className="pill-stat">Roll Streak: {rollStreak} 🔥</div>
             <div className="pill-stat">
                 <span className="online-dot" /> Users online: 962
