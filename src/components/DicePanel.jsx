@@ -50,8 +50,8 @@ export default function DicePanel({
             </div>
 
             <div className="roll-id">
-                <span>ID:</span>
-                <strong>WdcLlIdlIe</strong>
+                <span className="maks">ID:</span>
+                <strong>IIdiWceISc</strong>
             </div>
 
             <button className="verify-btn" onClick={onVerify}>
